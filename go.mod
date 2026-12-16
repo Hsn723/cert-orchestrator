@@ -5,7 +5,7 @@ go 1.27.0
 require (
 	github.com/cert-manager/cert-manager v1.21.3
 	github.com/google/certificate-transparency-go v1.5.0
-	github.com/onsi/ginkgo/v2 v2.36.0
+	github.com/onsi/ginkgo/v2 v2.37.0
 	github.com/onsi/gomega v1.45.0
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/crypto v0.61.0
@@ -34,7 +34,7 @@ require (
 	github.com/go-logr/stdr v1.2.2 // indirect
 	github.com/go-logr/zapr v1.3.0 // indirect
 	github.com/go-openapi/jsonpointer v1.0.4 // indirect
-	github.com/go-openapi/jsonreference v1.0.3 // indirect
+	github.com/go-openapi/jsonreference v1.0.4 // indirect
 	github.com/go-openapi/swag v0.29.3 // indirect
 	github.com/go-openapi/swag/cmdutils v0.29.3 // indirect
 	github.com/go-openapi/swag/conv v0.29.3 // indirect
