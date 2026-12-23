@@ -5,8 +5,8 @@ go 1.27.4
 require (
 	github.com/cert-manager/cert-manager v1.22.0
 	github.com/google/certificate-transparency-go v1.5.0
-	github.com/onsi/ginkgo/v2 v2.39.0
-	github.com/onsi/gomega v1.47.0
+	github.com/onsi/ginkgo/v2 v2.39.1
+	github.com/onsi/gomega v1.47.1
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/crypto v0.62.0
 	k8s.io/api v0.38.0
@@ -17,7 +17,7 @@ require (
 )
 
 require (
-	cel.dev/cel-go v0.33.4 // indirect
+	cel.dev/cel-go v0.33.5 // indirect
 	cel.dev/expr v0.27.0 // indirect
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
 	github.com/antlr4-go/antlr/v4 v4.13.1 // indirect
